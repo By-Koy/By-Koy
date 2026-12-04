@@ -1,5 +1,10 @@
-## Hi there 👋
+## Hiiiiii
+I'm Koy! (They/She/He, fluid) \
+A little cat-they who decided to code one day :p \
+I like Rust, Minecraft, Hardware development, and much more!! ^.^
 
+I'm open to collaborate!! (email me koy@camerini.me) \
+![Some Stats!](https://github-readme-stats.hackclub.dev/api/wakatime?username=30576&api_domain=hackatime.hackclub.com&theme=transparent&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8)
 <!--
 **By-Koy/By-Koy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
